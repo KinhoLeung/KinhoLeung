@@ -82,11 +82,11 @@ https://skillicons.dev/icons?i=bash,c,cpp,cmake,git,github,githubactions,gmail,l
 # ⚡ Recent GitHub Activity
 <!--RECENT_ACTIVITY:start-->
 1. 🔱 Forked [KinhoLeung/aramhex](https://github.com/KinhoLeung/aramhex) from [czgreat/aramhex](https://github.com/czgreat/aramhex)<br>
-2. ⭐ Starred [Vialibrex/FlClash](https://github.com/Vialibrex/FlClash)<br>
+2. ⭐ Starred [concord-net/FlClash](https://github.com/concord-net/FlClash)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Sunday, November 29th, 2026, 9:17:26 AM
+Last Updated: Sunday, November 29th, 2026, 6:08:48 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--
