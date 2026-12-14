@@ -99,7 +99,7 @@ Last Updated: Monday, December 14th, 2026, 1:43:00 AM
   </a>
 </div>
 -->
-
+<!--
 # 🎮 Steam Recently Played
 <div align="center">
   <a href="https://github.com/KinhoLeung/Steam-Readme">
@@ -110,20 +110,23 @@ Last Updated: Monday, December 14th, 2026, 1:43:00 AM
     </picture>
   </a>
 </div>
-
-
+-->
+<!--
 # 🗒️ Latest Blogs Posts
+-->
 <!-- BLOG-POST-LIST:START -->
-- [WSL2连接USB存储设备](https://oathblade.com/posts/wsl2-usb/wsl2%E8%BF%9E%E6%8E%A5usb%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87/)
+<!--- [WSL2连接USB存储设备](https://oathblade.com/posts/wsl2-usb/wsl2%E8%BF%9E%E6%8E%A5usb%E5%AD%98%E5%82%A8%E8%AE%BE%E5%A4%87/) -->
 <!-- BLOG-POST-LIST:END -->
 
+
+<!--
 # 📫 Contact Me
 - 📧[Email](mailto:KinhoLeung6119@gmail.com)
+-->
 
-
-<div align="center">
+<!-- <div align="center">
     <img src="https://github.com/KinhoLeung/KinhoLeung/raw/main/github-footer-image.svg" />
-</div>
+</div> -->
 <!--
 **KinhoLeung/KinhoLeung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
